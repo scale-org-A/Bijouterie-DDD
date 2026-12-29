@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="api-gateway" target="17" />
+      <module name="config-service" target="21" />
+      <module name="order-service" target="17" />
+      <module name="product-service (1)" target="21" />
+      <module name="product-service (2)" target="21" />
+      <module name="service-auth" target="21" />
+      <module name="Stock_Microservice" target="17" />
+    </bytecodeTargetLevel>
+  </component>
+</project>
